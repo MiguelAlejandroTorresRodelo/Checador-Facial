@@ -1,0 +1,6 @@
+/* Estilos mínimos adicionales; Tailwind cubre la mayoría */
+
+/* Ocultar elementos con la clase hidden (por si se usa sin Tailwind) */
+.hidden {
+  display: none;
+}
